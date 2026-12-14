@@ -1,0 +1,23 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "SSStavJi Workspace",
+  "version": "3.1.0",
+  "identifier": "cz.ssstavji.workspace",
+  "build": {
+    "frontendDist": "../src"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Střední škola stavební Jihlava – Stavební Workspace v3.1",
+        "width": 1420,
+        "height": 900,
+        "resizable": true
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"]
+  }
+}

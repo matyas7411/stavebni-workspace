@@ -1,0 +1,14 @@
+{
+  "norma": "ČSN EN 1991-1-1 (Tab. 18)",
+  "categories": [
+    { "code": "A_byt", "label": "A – Obytné plochy (byty, pokoje)", "qk": 1.50 },
+    { "code": "A_schod", "label": "A – Schodiště v obytných budovách", "qk": 3.00 },
+    { "code": "B_kanc", "label": "B – Kancelářské plochy", "qk": 2.50 },
+    { "code": "C1_skola", "label": "C1 – Plochy se stoly (školy, kavárny, jídelny)", "qk": 3.00 },
+    { "code": "C2_sedadla", "label": "C2 – Plochy se sedadly (kina, sály, kostely)", "qk": 4.00 },
+    { "code": "C3_pohyb", "label": "C3 – Veřejné prostory bez překážek (chodby, muzea)", "qk": 5.00 },
+    { "code": "C4_sport", "label": "C4 – Taneční sály, tělocvičny, jeviště", "qk": 5.00 },
+    { "code": "D1_obchod", "label": "D1/D2 – Obchodní plochy a obchodní domy", "qk": 5.00 },
+    { "code": "E1_sklad", "label": "E1 – Skladovací plochy a archivy", "qk": 7.50 }
+  ]
+}

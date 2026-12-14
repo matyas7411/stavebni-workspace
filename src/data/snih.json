@@ -1,0 +1,12 @@
+{
+  "norma": "ČSN EN 1991-1-3 (Tab. 19)",
+  "regions": [
+    { "code": "I", "label": "I. sněhová oblast (0,70 kN/m²)", "sk": 0.70 },
+    { "code": "II", "label": "II. sněhová oblast (1,00 kN/m²)", "sk": 1.00 },
+    { "code": "III", "label": "III. sněhová oblast – Jihlava (1,50 kN/m²)", "sk": 1.50 },
+    { "code": "IV", "label": "IV. sněhová oblast (2,00 kN/m²)", "sk": 2.00 },
+    { "code": "V", "label": "V. sněhová oblast (2,50 kN/m²)", "sk": 2.50 },
+    { "code": "VI", "label": "VI. sněhová oblast (3,00 kN/m²)", "sk": 3.00 },
+    { "code": "VII", "label": "VII. sněhová oblast (4,00 kN/m²)", "sk": 4.00 }
+  ]
+}

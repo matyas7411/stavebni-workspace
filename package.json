@@ -1,0 +1,11 @@
+{
+  "name": "ssstavji-statika",
+  "version": "3.1.0",
+  "description": "Stavební Workspace v3.0 - SŠ stavební Jihlava",
+  "scripts": {
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "version": "3.0.0",
+  "updated": "2026-12-14",
+  "note": "Objemové tíhy a tepelné vodivosti materiálů (ČSN EN 1991-1-1 / ČSN 73 0540-2)",
+  "items": [
+    { "id": "porotherm_450", "name": "Zdivo Porotherm tl. 450 mm", "gamma": 7.40, "lambda": 0.14 },
+    { "id": "porotherm_300", "name": "Zdivo Porotherm tl. 300 mm", "gamma": 8.00, "lambda": 0.16 },
+    { "id": "vpc_240", "name": "Vápenopískové zdivo VPC tl. 240 mm", "gamma": 18.00, "lambda": 0.99 },
+    { "id": "vpc_175", "name": "Vápenopískové zdivo VPC tl. 175 mm", "gamma": 18.50, "lambda": 0.99 },
+    { "id": "beton_prosty", "name": "Prostý beton (základové pasy)", "gamma": 23.00, "lambda": 1.58 },
+    { "id": "zelbet", "name": "Železobeton monolitický", "gamma": 25.00, "lambda": 1.74 },
+    { "id": "strop_porotherm", "name": "Stropní kce Porotherm tl. 250 mm", "gamma": 14.00, "lambda": 0.45 },
+    { "id": "strop_prefa", "name": "Systémový prefamonolit tl. 200 mm", "gamma": 24.00, "lambda": 1.65 },
+    { "id": "podlaha_odhad", "name": "Podlahové souvrství (odborný odhad)", "gamma": 12.00, "lambda": 0.35 },
+    { "id": "strecha_odhad", "name": "Střešní konstrukce (zjednodušení)", "gamma": 9.00, "lambda": 0.04 }
+  ],
+  "thermalLayers": [
+    { "name": "Vnitřní vápenocementová omítka", "d": 0.015, "lambda": 0.88 },
+    { "name": "Nosné zdivo VPC 240 mm", "d": 0.240, "lambda": 0.99 },
+    { "name": "Tepelná izolace EPS 70F (šedý)", "d": 0.180, "lambda": 0.032 },
+    { "name": "Vnější tenkovrstvá silikonová omítka", "d": 0.005, "lambda": 0.80 }
+  ]
+}

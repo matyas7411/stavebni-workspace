@@ -1,0 +1,64 @@
+{
+  "presets": {
+    "B_podelna": {
+      "name": "Obvodový pas „B“ – Podélná zeď",
+      "wallType": "Obvodová podélná nosná zeď (Pas B)",
+      "wallThickness": 0.45,
+      "wallHeight": 6.35,
+      "wallGamma": 7.40,
+      "footingWidth": 0.75,
+      "footingHeight": 0.60,
+      "footingGamma": 23.00,
+      "rdt": 250,
+      "kSafety": 1.10,
+      "roofWidth": 5.20,
+      "roofThickness": 0.40,
+      "roofGamma": 9.00,
+      "snowRegion": "III",
+      "floors": [
+        { "name": "1. NP (nad 1. PP)", "slabWidth": 3.20, "slabThick": 0.25, "slabGamma": 14.0, "floorWidth": 2.75, "floorThick": 0.15, "floorGamma": 12.0, "liveCat": "A_byt" },
+        { "name": "2. NP", "slabWidth": 3.20, "slabThick": 0.25, "slabGamma": 14.0, "floorWidth": 2.75, "floorThick": 0.10, "floorGamma": 12.0, "liveCat": "A_byt" }
+      ]
+    },
+    "A_podelna": {
+      "name": "Vnitřní pas „A“ – Podélná zeď",
+      "wallType": "Vnitřní podélná nosná zeď (Pas A)",
+      "wallThickness": 0.25,
+      "wallHeight": 6.35,
+      "wallGamma": 7.40,
+      "footingWidth": 0.85,
+      "footingHeight": 0.60,
+      "footingGamma": 23.00,
+      "rdt": 250,
+      "kSafety": 1.10,
+      "roofWidth": 4.125,
+      "roofThickness": 0.40,
+      "roofGamma": 9.00,
+      "snowRegion": "III",
+      "floors": [
+        { "name": "1. NP (nad 1. PP)", "slabWidth": 4.125, "slabThick": 0.25, "slabGamma": 14.0, "floorWidth": 4.125, "floorThick": 0.15, "floorGamma": 12.0, "liveCat": "A_byt" },
+        { "name": "2. NP", "slabWidth": 4.125, "slabThick": 0.25, "slabGamma": 14.0, "floorWidth": 4.125, "floorThick": 0.10, "floorGamma": 12.0, "liveCat": "A_byt" }
+      ]
+    },
+    "B_pricna": {
+      "name": "Obvodový pas „B“ – Příčná zeď",
+      "wallType": "Obvodová příčná nosná zeď (Pas B)",
+      "wallThickness": 0.45,
+      "wallHeight": 6.35,
+      "wallGamma": 7.40,
+      "footingWidth": 0.60,
+      "footingHeight": 0.60,
+      "footingGamma": 23.00,
+      "rdt": 250,
+      "kSafety": 1.10,
+      "roofWidth": 3.20,
+      "roofThickness": 0.40,
+      "roofGamma": 9.00,
+      "snowRegion": "III",
+      "floors": [
+        { "name": "1. NP (nad 1. PP)", "slabWidth": 3.20, "slabThick": 0.25, "slabGamma": 14.0, "floorWidth": 2.75, "floorThick": 0.15, "floorGamma": 12.0, "liveCat": "A_byt" },
+        { "name": "2. NP", "slabWidth": 3.20, "slabThick": 0.25, "slabGamma": 14.0, "floorWidth": 2.75, "floorThick": 0.10, "floorGamma": 12.0, "liveCat": "A_byt" }
+      ]
+    }
+  }
+}
